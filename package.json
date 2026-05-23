@@ -1,0 +1,21 @@
+{
+  "name": "albaraka-supplies-api",
+  "version": "1.0.0",
+  "description": "Albaraka Supplies LLC — inventory and order management API",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "nodemon src/index.js",
+    "test": "jest --runInBand"
+  },
+  "dependencies": {
+    "@sentry/node": "^8.0.0",
+    "express": "^4.19.0",
+    "dotenv": "^16.4.0"
+  },
+  "devDependencies": {
+    "jest": "^29.7.0",
+    "nodemon": "^3.1.0",
+    "supertest": "^7.0.0"
+  }
+}
